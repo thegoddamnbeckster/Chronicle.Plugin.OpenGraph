@@ -1,0 +1,10 @@
+﻿{
+  "plugin_id": "chronicle.plugin.opengraph",
+  "name": "OpenGraph",
+  "version": "1.0.0",
+  "author": "thegoddamnbeckster",
+  "description": "Chronicle metadata plugin for OpenGraph.",
+  "entry_type": "Chronicle.Plugin.OpenGraph.OpenGraphPlugin",
+  "min_chronicle_version": "0.6.0",
+  "supported_media_types": ["weblink"]
+}
